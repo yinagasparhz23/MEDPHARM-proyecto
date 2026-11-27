@@ -1,9 +1,10 @@
+/* Archivo: estilo.css - Estilos visuales del sistema MEDPHARM */
 /* === ESTILOS GENERALES === */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: 'Georgia', 'Times New Roman', serif;
+  font-family: "Georgia", "Times New Roman", serif;
 }
 
 body {
@@ -11,8 +12,12 @@ body {
   color: #1a1a2e;
 }
 
-.oculto { display: none !important; }
-.visible { display: block; }
+.oculto {
+  display: none !important;
+}
+.visible {
+  display: block;
+}
 
 /* === PANTALLA DE INICIO DE SESIÓN === */
 .pantalla-login {
@@ -49,7 +54,7 @@ body {
   font-weight: 700;
   color: #0f1e3d;
   letter-spacing: 2px;
-  font-family: 'Georgia', serif;
+  font-family: "Georgia", serif;
 }
 
 .subtitulo-login {
@@ -95,7 +100,9 @@ body {
   font-size: 16px;
   font-weight: 600;
   cursor: pointer;
-  transition: transform 0.2s, box-shadow 0.2s;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
   margin-bottom: 16px;
 }
 
@@ -162,7 +169,7 @@ body {
   font-weight: 700;
   letter-spacing: 1px;
   color: white;
-  font-family: 'Georgia', serif;
+  font-family: "Georgia", serif;
 }
 
 .logo p {
@@ -181,7 +188,7 @@ body {
 .boton-menu {
   background: transparent;
   border: none;
-  color: rgba(255,255,255,0.7);
+  color: rgba(255, 255, 255, 0.7);
   padding: 14px 16px;
   text-align: left;
   font-size: 15px;
@@ -191,7 +198,7 @@ body {
 }
 
 .boton-menu:hover {
-  background: rgba(255,255,255,0.08);
+  background: rgba(255, 255, 255, 0.08);
   color: white;
 }
 
@@ -199,7 +206,7 @@ body {
   background: white;
   color: #b71c1c;
   font-weight: 700;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 }
 
 .pie-menu {
@@ -215,7 +222,7 @@ body {
   align-items: center;
   gap: 12px;
   padding: 12px;
-  background: rgba(255,255,255,0.05);
+  background: rgba(255, 255, 255, 0.05);
   border-radius: 10px;
 }
 
@@ -272,8 +279,14 @@ body {
 }
 
 @keyframes aparecer {
-  from { opacity: 0; transform: translateY(6px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .pantalla.visible {
@@ -339,7 +352,8 @@ h2 {
 }
 
 /* === TARJETAS === */
-.tarjetas-resumen, .resumen-vencimientos {
+.tarjetas-resumen,
+.resumen-vencimientos {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 16px;
@@ -350,18 +364,34 @@ h2 {
   background: white;
   padding: 24px;
   border-radius: 12px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
   border-left: 4px solid;
 }
 
-.tarjeta.azul { border-color: #1e40af; }
-.tarjeta.azul h3 { color: #1e40af; }
-.tarjeta.roja { border-color: #d32f2f; }
-.tarjeta.roja h3 { color: #b71c1c; }
-.tarjeta.amarilla { border-color: #f59e0b; }
-.tarjeta.amarilla h3 { color: #b45309; }
-.tarjeta.gris { border-color: #9ca3af; }
-.tarjeta.gris h3 { color: #6b7280; }
+.tarjeta.azul {
+  border-color: #1e40af;
+}
+.tarjeta.azul h3 {
+  color: #1e40af;
+}
+.tarjeta.roja {
+  border-color: #d32f2f;
+}
+.tarjeta.roja h3 {
+  color: #b71c1c;
+}
+.tarjeta.amarilla {
+  border-color: #f59e0b;
+}
+.tarjeta.amarilla h3 {
+  color: #b45309;
+}
+.tarjeta.gris {
+  border-color: #9ca3af;
+}
+.tarjeta.gris h3 {
+  color: #6b7280;
+}
 
 .tarjeta h3 {
   font-size: 32px;
@@ -379,7 +409,7 @@ h2 {
   padding: 24px;
   border-radius: 12px;
   margin-bottom: 24px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
 }
 
 .formulario-agregar h3 {
@@ -447,7 +477,7 @@ h2 {
   background: white;
   border-radius: 12px;
   padding: 20px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
   margin-bottom: 20px;
 }
 
@@ -477,10 +507,22 @@ td {
   font-size: 14px;
 }
 
-.ok { color: #16a34a; font-weight: 600; }
-.bajo { color: #f59e0b; font-weight: 600; }
-.sin-stock { color: #ef4444; font-weight: 600; }
-.vencido { color: #dc2626; font-weight: 700; }
+.ok {
+  color: #16a34a;
+  font-weight: 600;
+}
+.bajo {
+  color: #f59e0b;
+  font-weight: 600;
+}
+.sin-stock {
+  color: #ef4444;
+  font-weight: 600;
+}
+.vencido {
+  color: #dc2626;
+  font-weight: 700;
+}
 
 .btn-eliminar {
   background: #fef2f2;
@@ -516,7 +558,7 @@ td {
   background: white;
   padding: 24px;
   border-radius: 12px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
   position: relative;
 }
 
@@ -577,7 +619,10 @@ td {
 
 /* === RESPONSIVO === */
 @media (max-width: 900px) {
-  .dos-columnas, .grid-proveedores, .tarjetas-resumen, .resumen-vencimientos {
+  .dos-columnas,
+  .grid-proveedores,
+  .tarjetas-resumen,
+  .resumen-vencimientos {
     grid-template-columns: 1fr;
   }
   .fila-form-doble {
